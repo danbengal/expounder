@@ -1,0 +1,21 @@
+{
+  "name": "expounder",
+  "version": "1.0.0",
+  "description": "Turn a thin project brief into a deep, layered, build-ready spec — without drifting off your actual intent. 'I barely know her.'",
+  "author": {
+    "name": "danbengal",
+    "email": "danbengal@gmail.com"
+  },
+  "homepage": "https://github.com/danbengal/expounder",
+  "repository": "https://github.com/danbengal/expounder",
+  "license": "MIT",
+  "keywords": [
+    "planning",
+    "spec",
+    "brainstorming",
+    "scoping",
+    "ideation",
+    "product",
+    "anti-drift"
+  ]
+}

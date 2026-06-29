@@ -1,0 +1,20 @@
+{
+  "name": "expounder",
+  "owner": {
+    "name": "danbengal",
+    "url": "https://github.com/danbengal"
+  },
+  "metadata": {
+    "description": "EXPOUNDER — the deep-planning skill that grows a thin brief into a build-ready spec.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "expounder",
+      "source": "./",
+      "description": "Turn a thin project brief into a deep, layered, build-ready spec — without drifting off your actual intent.",
+      "version": "1.0.0",
+      "keywords": ["planning", "spec", "brainstorming", "scoping", "ideation"]
+    }
+  ]
+}
